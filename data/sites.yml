@@ -40,6 +40,9 @@ categories:
   - name: arXiv 免费分布式
     description: 开放获取的资源库
     url: https://arxiv.org/
+  - name: Claude 环境监察
+    description: Claude
+    url: https://ip.net.coffee/claude/
 - name: 财务资讯
   sites:
   - name: Endowus
